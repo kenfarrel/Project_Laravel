@@ -157,7 +157,7 @@
     <!-- Footer -->
     <footer class="bg-gray-900 text-white py-8 mt-12">
         <div class="max-w-7xl mx-auto px-6 text-center">
-            <p>&copy; 2024 Muhammad Ken Farrel Wahab. All rights reserved.</p>
+            <p>&copy; 2026 Muhammad Ken Farrel Wahab. All rights reserved.</p>
         </div>
     </footer>
 </body>

@@ -194,35 +194,35 @@
 </header>
 
 <!-- Features Section with Enhanced Animations -->
-<section class="py-24 bg-gray-50 relative overflow-hidden">
+<section class="py-24 bg-gradient-to-br from-gray-800 via-gray-700 to-gray-800 relative overflow-hidden">
     <!-- Background Pattern -->
-    <div class="absolute inset-0 opacity-3">
-        <div class="absolute top-0 left-0 w-full h-full bg-gradient-to-br from-blue-50 to-purple-50"></div>
-        <div class="absolute top-10 left-10 w-32 h-32 bg-blue-200 rounded-full"></div>
-        <div class="absolute bottom-10 right-10 w-24 h-24 bg-purple-200 rounded-full"></div>
+    <div class="absolute inset-0 opacity-5">
+        <div class="absolute top-0 left-0 w-full h-full bg-gradient-to-br from-blue-800/10 to-purple-800/10"></div>
+        <div class="absolute top-10 left-10 w-32 h-32 bg-blue-700/20 rounded-full"></div>
+        <div class="absolute bottom-10 right-10 w-24 h-24 bg-purple-700/20 rounded-full"></div>
     </div>
 
     <div class="relative max-w-7xl mx-auto px-6">
         <div class="text-center mb-16 animate-fade-in-up">
-            <h2 class="text-4xl md:text-5xl font-bold text-gray-800 mb-4">
-                Mengapa <span class="bg-gradient-to-r from-blue-600 to-purple-600 bg-clip-text text-transparent">Memilih Kami?</span>
+            <h2 class="text-4xl md:text-5xl font-bold text-white mb-4">
+                Mengapa <span class="bg-gradient-to-r from-blue-400 to-purple-400 bg-clip-text text-transparent">Memilih Kami?</span>
             </h2>
             <div class="w-24 h-1 bg-gradient-to-r from-blue-500 to-purple-500 rounded-full mx-auto mb-6"></div>
-            <p class="text-lg text-gray-600 max-w-2xl mx-auto">
+            <p class="text-lg text-gray-300 max-w-2xl mx-auto">
                 Kami berkomitmen memberikan pengalaman terbaik dengan teknologi terkini dan desain yang memukau
             </p>
         </div>
 
         <div class="grid md:grid-cols-3 gap-8">
             <!-- Feature 1 -->
-            <div class="group relative bg-white p-8 rounded-2xl shadow-lg hover:shadow-2xl transform hover:-translate-y-2 transition-all duration-500 border border-gray-100 overflow-hidden animate-fade-in-up-delayed">
-                <div class="absolute inset-0 bg-gradient-to-br from-blue-50 to-indigo-50 opacity-0 group-hover:opacity-100 transition-opacity duration-300"></div>
+            <div class="group relative bg-gray-800 p-8 rounded-2xl shadow-lg hover:shadow-2xl transform hover:-translate-y-2 transition-all duration-500 border border-gray-700 overflow-hidden animate-fade-in-up-delayed">
+                <div class="absolute inset-0 bg-gradient-to-br from-blue-900/50 to-indigo-900/50 opacity-0 group-hover:opacity-100 transition-opacity duration-300"></div>
                 <div class="relative z-10">
                     <div class="w-16 h-16 bg-gradient-to-r from-blue-500 to-blue-600 text-white rounded-2xl flex items-center justify-center mb-6 mx-auto transform group-hover:scale-110 group-hover:rotate-12 transition-all duration-300 shadow-lg">
                         <i class="fas fa-rocket text-2xl"></i>
                     </div>
-                    <h3 class="text-2xl font-bold text-gray-800 mb-4 text-center">Performa Cepat</h3>
-                    <p class="text-gray-600 text-center leading-relaxed">
+                    <h3 class="text-2xl font-bold text-white mb-4 text-center">Performa Cepat</h3>
+                    <p class="text-gray-300 text-center leading-relaxed">
                         Optimasi kecepatan tingkat tinggi untuk pengalaman pengguna terbaik dengan teknologi terkini.
                     </p>
                 </div>
@@ -231,14 +231,14 @@
             </div>
 
             <!-- Feature 2 -->
-            <div class="group relative bg-white p-8 rounded-2xl shadow-lg hover:shadow-2xl transform hover:-translate-y-2 transition-all duration-500 border border-gray-100 overflow-hidden animate-fade-in-up-delayed-2">
-                <div class="absolute inset-0 bg-gradient-to-br from-purple-50 to-pink-50 opacity-0 group-hover:opacity-100 transition-opacity duration-300"></div>
+            <div class="group relative bg-gray-800 p-8 rounded-2xl shadow-lg hover:shadow-2xl transform hover:-translate-y-2 transition-all duration-500 border border-gray-700 overflow-hidden animate-fade-in-up-delayed-2">
+                <div class="absolute inset-0 bg-gradient-to-br from-purple-900/50 to-pink-900/50 opacity-0 group-hover:opacity-100 transition-opacity duration-300"></div>
                 <div class="relative z-10">
                     <div class="w-16 h-16 bg-gradient-to-r from-purple-500 to-purple-600 text-white rounded-2xl flex items-center justify-center mb-6 mx-auto transform group-hover:scale-110 group-hover:rotate-12 transition-all duration-300 shadow-lg">
                         <i class="fas fa-layer-group text-2xl"></i>
                     </div>
-                    <h3 class="text-2xl font-bold text-gray-800 mb-4 text-center">Desain Modern</h3>
-                    <p class="text-gray-600 text-center leading-relaxed">
+                    <h3 class="text-2xl font-bold text-white mb-4 text-center">Desain Modern</h3>
+                    <p class="text-gray-300 text-center leading-relaxed">
                         Visual yang bersih dan mengikuti tren desain industri terkini dengan animasi yang halus.
                     </p>
                 </div>
@@ -247,14 +247,14 @@
             </div>
 
             <!-- Feature 3 -->
-            <div class="group relative bg-white p-8 rounded-2xl shadow-lg hover:shadow-2xl transform hover:-translate-y-2 transition-all duration-500 border border-gray-100 overflow-hidden animate-fade-in-up-delayed-3">
-                <div class="absolute inset-0 bg-gradient-to-br from-green-50 to-emerald-50 opacity-0 group-hover:opacity-100 transition-opacity duration-300"></div>
+            <div class="group relative bg-gray-800 p-8 rounded-2xl shadow-lg hover:shadow-2xl transform hover:-translate-y-2 transition-all duration-500 border border-gray-700 overflow-hidden animate-fade-in-up-delayed-3">
+                <div class="absolute inset-0 bg-gradient-to-br from-green-900/50 to-emerald-900/50 opacity-0 group-hover:opacity-100 transition-opacity duration-300"></div>
                 <div class="relative z-10">
                     <div class="w-16 h-16 bg-gradient-to-r from-green-500 to-green-600 text-white rounded-2xl flex items-center justify-center mb-6 mx-auto transform group-hover:scale-110 group-hover:rotate-12 transition-all duration-300 shadow-lg">
                         <i class="fas fa-shield-alt text-2xl"></i>
                     </div>
-                    <h3 class="text-2xl font-bold text-gray-800 mb-4 text-center">Keamanan Terjamin</h3>
-                    <p class="text-gray-600 text-center leading-relaxed">
+                    <h3 class="text-2xl font-bold text-white mb-4 text-center">Keamanan Terjamin</h3>
+                    <p class="text-gray-300 text-center leading-relaxed">
                         Implementasi keamanan terbaik untuk melindungi data Anda dengan standar internasional.
                     </p>
                 </div>
@@ -295,6 +295,63 @@
                 <div class="text-5xl font-bold text-green-400 mb-2" data-counter="24">0</div>
                 <p class="text-gray-300">Jam Support</p>
             </div>
+        </div>
+    </div>
+</section>
+
+<!-- Mari Berkolaborasi Section -->
+<section class="py-20 bg-gradient-to-br from-gray-800 via-gray-700 to-gray-800 text-white relative overflow-hidden">
+    <!-- Background Pattern -->
+    <div class="absolute inset-0 opacity-5">
+        <div class="absolute top-0 left-0 w-full h-full bg-gradient-to-br from-blue-800/10 to-purple-800/10"></div>
+        <div class="absolute top-10 left-10 w-32 h-32 bg-blue-700/20 rounded-full animate-pulse"></div>
+        <div class="absolute bottom-10 right-10 w-24 h-24 bg-purple-700/20 rounded-full animate-pulse"></div>
+    </div>
+
+    <div class="relative max-w-7xl mx-auto px-6 text-center">
+        <div class="mb-12 animate-fade-in-up">
+            <h2 class="text-4xl md:text-5xl font-bold mb-4">
+                Mari <span class="bg-gradient-to-r from-yellow-300 to-pink-300 bg-clip-text text-transparent animate-pulse">Berkolaborasi!</span>
+            </h2>
+            <div class="w-24 h-1 bg-gradient-to-r from-yellow-400 to-pink-400 rounded-full mx-auto mb-6"></div>
+            <p class="text-lg text-gray-300 max-w-2xl mx-auto leading-relaxed">
+                Saya siap berkolaborasi dan membangun sesuatu yang luar biasa bersama Anda. Mari kita wujudkan visi dan ide kreatif menjadi realitas!
+            </p>
+        </div>
+
+        <div class="flex flex-col sm:flex-row gap-6 justify-center items-center animate-fade-in-up-delayed">
+            <a href="{{ route('contact') }}"
+               class="group relative bg-gradient-to-r from-yellow-400 to-pink-400 text-black px-8 py-4 rounded-xl font-semibold text-center transform hover:scale-105 transition-all duration-300 shadow-lg hover:shadow-2xl overflow-hidden">
+                <span class="relative z-10 flex items-center justify-center">
+                    <i class="fas fa-handshake mr-2 group-hover:animate-bounce"></i>
+                    Mulai Kolaborasi
+                </span>
+                <div class="absolute inset-0 bg-gradient-to-r from-yellow-300 to-pink-300 opacity-0 group-hover:opacity-100 transition-opacity duration-300"></div>
+            </a>
+
+            <a href="{{ route('projects') }}"
+               class="group relative border-2 border-white/30 text-white px-8 py-4 rounded-xl font-semibold text-center transform hover:scale-105 transition-all duration-300 hover:border-white hover:shadow-lg backdrop-blur-sm">
+                <span class="flex items-center justify-center">
+                    <i class="fas fa-eye mr-2 group-hover:animate-pulse"></i>
+                    Lihat Portofolio
+                </span>
+            </a>
+        </div>
+
+        <!-- Social Links -->
+        <div class="flex justify-center space-x-6 mt-12 animate-fade-in-up-delayed-2">
+            <a href="https://www.linkedin.com/in/muhammad-ken-farrel-wahab" target="_blank" class="w-12 h-12 bg-white/10 backdrop-blur-md text-white rounded-full flex items-center justify-center transform hover:scale-110 transition-all duration-300 hover:shadow-lg border border-white/20" data-tooltip="LinkedIn">
+                <i class="fab fa-linkedin-in"></i>
+            </a>
+            <a href="https://github.com/kenfarrel" target="_blank" class="w-12 h-12 bg-white/10 backdrop-blur-md text-white rounded-full flex items-center justify-center transform hover:scale-110 transition-all duration-300 hover:shadow-lg border border-white/20" data-tooltip="GitHub">
+                <i class="fab fa-github"></i>
+            </a>
+            <a href="https://twitter.com/kenfarrel" target="_blank" class="w-12 h-12 bg-white/10 backdrop-blur-md text-white rounded-full flex items-center justify-center transform hover:scale-110 transition-all duration-300 hover:shadow-lg border border-white/20" data-tooltip="Twitter">
+                <i class="fab fa-twitter"></i>
+            </a>
+            <a href="https://www.instagram.com/kenfarrel" target="_blank" class="w-12 h-12 bg-white/10 backdrop-blur-md text-white rounded-full flex items-center justify-center transform hover:scale-110 transition-all duration-300 hover:shadow-lg border border-white/20" data-tooltip="Instagram">
+                <i class="fab fa-instagram"></i>
+            </a>
         </div>
     </div>
 </section>
